@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0D9488&height=160&section=header&text=Hi%2C%20I%27m%20SayyapCR7&fontSize=44&fontColor=ffffff&desc=SUIIIIIII&descSize=18&descAlignY=72" alt="Hi, I'm SayyapCR7. SUIIIIIII" />
-
+<img src="banner.png" alt="Hi, I'm SayyapCR7. SUIIIIIII" />
 <br />
 
 
