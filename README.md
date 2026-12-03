@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="Hi, I'm SayyapCR7. SUIIIIIII" />
+<img src="banner.png" alt="I'm SayyapCR7. SUIIIIIII" />
 <br />
 
 
